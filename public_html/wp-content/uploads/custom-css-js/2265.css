@@ -1,0 +1,66 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+/* Container focus and typography */
+.wpcf7 {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: #333;
+}
+
+/* Modern Input Styling */
+.form-input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #e2e8f0; /* Soft gray border */
+    border-radius: 10px;       /* Rounded corners */
+    background-color: #f8fafc;
+    transition: all 0.3s ease; /* Smooth animation */
+    box-sizing: border-box;
+    font-size: 16px;           /* Prevents iOS zoom-in on focus */
+}
+
+/* Interactive Hover/Focus State */
+.form-input:hover {
+    border-color: #cbd5e1;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #3b82f6;     /* Modern Blue */
+    background-color: #fff;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1); /* Soft glow effect */
+}
+
+/* Textarea height */
+textarea.form-input {
+    height: 150px;
+    resize: vertical;
+}
+
+/* Modern Button with Gradient and Shadow */
+.form-button {
+    width: 100%;               /* Full width looks better on mobile */
+    background: #155DFC;
+    color: white;
+    padding: 16px 24px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.form-button:active {
+    transform: translateY(0);
+}
+
+/* Label Styling */
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #475569;
+    font-size: 14px;
+}</style>
+<!-- end Simple Custom CSS and JS -->

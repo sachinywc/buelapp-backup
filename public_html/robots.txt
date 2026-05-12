@@ -1,0 +1,131 @@
+# =========================
+# Universal Access Bots
+# =========================
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: MetaBot
+Allow: /
+
+User-agent: xAIBot
+Allow: /
+
+User-agent: MicrosoftBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: QwenBot
+Allow: /
+
+User-agent: ErnieBot
+Allow: /
+
+User-agent: PanguBot
+Allow: /
+
+User-agent: TencentBot
+Allow: /
+
+User-agent: YandexLLMBot
+Allow: /
+
+User-agent: DeepSeekBot
+Allow: /
+
+User-agent: MistralBot
+Allow: /
+
+User-agent: AlephAlphaBot
+Allow: /
+
+User-agent: GoBot
+Allow: /
+
+
+# =========================
+# Malicious / Offline Tools
+# =========================
+User-agent: HTTrack
+User-agent: wget
+User-agent: curl
+User-agent: WebCopier
+User-agent: Offline Explorer
+User-agent: SiteSucker
+User-agent: Teleport
+User-agent: Go!Zilla
+User-agent: pavuk
+User-agent: SuperBot
+User-agent: FlashGet
+User-agent: WebZIP
+User-agent: WebStripper
+User-agent: BackStreet Browser
+User-agent: PageNest
+User-agent: SlySearch
+User-agent: WebFetch
+User-agent: Offline Navigator
+User-agent: WebReaper
+User-agent: Offline Commander
+Disallow: /
+
+
+# =========================
+# Default Rule (All Others)
+# =========================
+User-agent: *
+Disallow: /wp-admin/
+Disallow: /wp-comments/
+Disallow: /comments/feed/
+Disallow: /login.buel.app/
+Disallow: /pbx.buel.app/
+Disallow: /bucket.buel.app/
+Disallow: /private/
+Disallow: /temp/
+Disallow: /backup/
+Disallow: /admin/
+Disallow: /src/components/
+Disallow: /*?bu=
+
+Allow: /wp-admin/admin-ajax.php
+
+
+# =========================
+# Sitemaps
+# =========================
+Sitemap: https://buel.app/sitemap_index.xml
+Sitemap: https://buel.app/page-sitemap.xml
+Sitemap: https://buel.app/post-sitemap.xml

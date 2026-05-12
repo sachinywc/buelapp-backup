@@ -1,0 +1,29 @@
+# Dependencies
+vendor/
+node_modules/
+
+# Build / assets
+dist/
+build/
+
+# Logs and temporary
+*.log
+tmp/
+cache/
+storage/
+*.tmp
+
+# Environment / secrets
+.env
+.env.local
+
+# System / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Backups
+*.zip
+*.tar
+*.tar.gz
